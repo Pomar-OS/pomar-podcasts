@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Podcasts
+Name[en]=Podcasts
+X-Pomar-Nome=podcasts
+GenericName=Podcasts
+Comment=Siga programas e ouça episódios, com fila, capítulos e downloads
+Exec=macbook-podcasts %U
+Icon=macbook-podcasts
+Terminal=false
+Categories=AudioVideo;Audio;Player;Qt;
+Keywords=podcast;podcasts;rss;episódio;programa;áudio;
+X-Pomar-Keywords=podcast;podcasts;{palavras.podcasts}rss;episódio;programa;áudio;
+MimeType=x-scheme-handler/podcast;x-scheme-handler/pcast;x-scheme-handler/feed;
+StartupWMClass=macbook-podcasts
+StartupNotify=true
